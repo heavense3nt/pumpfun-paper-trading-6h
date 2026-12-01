@@ -34,7 +34,7 @@ Designed from scratch by analysing the 24h dev dataset (128,058 events, 1,222 co
 | Guardrails | met (60 distinct coins, drawdown ok) |
 | Top 3 coins | 35% of gains; without them PnL would be −0.07 SOL |
 
-Six-hour slices of the dev window (same parameters): +0.023 / +0.020 / +0.006 / −0.014 SOL — 3 of 4 positive. Stress test (20 rebuilt copies): median / p10 / p90 — see the grading log.
+Six-hour slices of the dev window (same parameters): +0.023 / +0.020 / +0.006 / −0.014 SOL — 3 of 4 positive. Stress test (10 rebuilt copies of the dev window): median −0.04, p10 −0.13, p90 +0.02 SOL; 6 of 10 copies lost money; the dev score sits above all 10 copies, so it leans on this window's particular coins — the final 6h window is a fresh draw.
 
 ## Run it
 
